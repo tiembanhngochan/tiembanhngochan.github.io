@@ -1,310 +1,93 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Tiệm Bánh Ngọc Hân - Rau Câu Ngon Mỗi Ngày</title>
-
-    <meta name="description" content="Tiệm Bánh Ngọc Hân chuyên rau câu, bánh flan thơm ngon, làm mới mỗi ngày. Nhận đặt tiệc sinh nhật, cúng và quà tặng tại TP.HCM.">
-
-    <meta name="theme-color" content="#fff0ed">
-
-    <link rel="icon" href="images/logo.jpg">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiệm Bánh Ngọc Hân — Rau câu tươi mát mỗi ngày</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo-rai-ca.png" alt="Logo Tiệm Bánh Ngọc Hân" onerror="this.style.display='none'">
+        <span>Tiệm Bánh Ngọc Hân</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="san-pham.html">Sản phẩm</a>
+        <a href="lien-he.html">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <a href="https://facebook.com" target="_blank" rel="noreferrer" class="social-btn" aria-label="Facebook">f</a>
+        <a href="https://zalo.me/0909123456" target="_blank" rel="noreferrer" class="social-btn" aria-label="Zalo">Zalo</a>
+        <button type="button" class="btn btn-primary" data-open-cart>
+          Đặt bánh ngay <span class="cart-count" style="display:none;">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
 
-<!-- HEADER -->
-<header class="header">
-    <div class="header-container">
-
-        <a href="index.html" class="logo">
-            <img src="images/logo.jpg" alt="Logo Tiệm Bánh Ngọc Hân">
-            <span>
-                Tiệm Bánh<br>
-                <strong>Ngọc Hân ♡</strong>
-            </span>
-        </a>
-
-        <nav class="navbar">
-            <a href="index.html" class="active">⌂ Trang chủ</a>
-            <a href="san-pham.html">♧ Sản phẩm</a>
-            <a href="lien-he.html">✉ Liên hệ</a>
-        </nav>
-
-        <div class="header-social">
-            <a href="https://www.facebook.com/p/Ti%E1%BB%87m-B%C3%A1nh-Ng%E1%BB%8Dc-H%C3%A2n-61592739145845/"
-               target="_blank" aria-label="Facebook">f</a>
-
-            <a href="https://zalo.me/0772789769"
-               target="_blank" aria-label="Zalo">Zalo</a>
-
-            <a href="https://zalo.me/0772789769"
-               target="_blank" class="order-button">
-                🛒 Đặt bánh ngay
-            </a>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker">Tiệm Bánh Ngọc Hân ♡</div>
+          <h1>Rau câu Ngọc Hân</h1>
+          <p class="hero-slogan">“Mát lạnh, thơm ngon, làm mới mỗi ngày.”</p>
+          <p class="hero-sub">Nhận đặt rau câu cho tiệc sinh nhật, cúng, quà tặng.</p>
+          <div class="hero-ctas">
+            <a href="san-pham.html" class="btn btn-primary">Xem sản phẩm →</a>
+            <a href="https://zalo.me/0909123456" target="_blank" rel="noreferrer" class="btn btn-outline">Đặt qua Zalo</a>
+          </div>
         </div>
-
-    </div>
-</header>
-
-
-<!-- HERO BANNER -->
-<section class="hero">
-
-    <div class="hero-content">
-
-        <span class="hero-label">Tiệm Bánh Ngọc Hân ♡</span>
-
-        <h1>Rau câu<br>Ngọc Hân</h1>
-
-        <h3>"Mát lạnh, thơm ngon, làm mới mỗi ngày."</h3>
-
-        <p>
-            Nhận đặt rau câu cho tiệc sinh nhật,
-            cúng, quà tặng và các dịp đặc biệt.
-        </p>
-
-        <div class="hero-buttons">
-            <a href="san-pham.html" class="btn-primary">
-                🛒 Xem sản phẩm →
-            </a>
-
-            <a href="https://zalo.me/0772789769"
-               target="_blank" class="btn-secondary">
-                ☎ Đặt qua Zalo
-            </a>
+        <div class="hero-visual">
+          <img src="images/hero-rau-cau.jpg" alt="Khay rau câu Ngọc Hân">
+          <div class="hero-badge">Ngon<br>mỗi ngày<br>♡</div>
         </div>
+      </div>
 
-    </div>
-
-    <div class="hero-image">
-        <div class="hero-decoration">♡</div>
-        <img src="images/banner.jpg"
-             alt="Các loại rau câu Tiệm Bánh Ngọc Hân"
-             onerror="this.style.display='none'">
-        <div class="hero-sticker">Ngon<br>mỗi ngày ♡</div>
-    </div>
-
-</section>
-
-
-<!-- THANH THÔNG BÁO CHẠY NGANG -->
-<section class="announcement">
-
-    <button class="ticker-arrow" id="tickerPrev" aria-label="Thông báo trước">‹</button>
-
-    <div class="ticker-window">
-        <div class="ticker-track" id="tickerTrack">
-
-            <div class="ticker-item">
-                <span>🌿</span>
-                <strong>Nguyên liệu sạch</strong> – An toàn cho cả nhà
-            </div>
-
-            <div class="ticker-item">
-                <span>🎁</span>
-                <strong>Nhận đặt theo yêu cầu</strong> – Tiệc sinh nhật, cúng, quà tặng
-            </div>
-
-            <div class="ticker-item">
-                <span>🏷️</span>
-                <strong>Ưu đãi đặc biệt</strong> – Giảm 10% cho đơn từ 200k
-            </div>
-
+      <div class="promo-strip">
+        <button type="button" class="promo-arrow" aria-label="Trước">‹</button>
+        <div class="promo-items">
+          <div class="promo-item">Nguyên liệu sạch – an toàn cho cả nhà</div>
+          <div class="promo-item">Nhận đặt theo yêu cầu: tiệc sinh nhật, cúng, quà tặng</div>
+          <div class="promo-item">Ưu đãi mừng mùa lễ: <strong>GIẢM 10%</strong> cho đơn từ 200k</div>
         </div>
-    </div>
+        <button type="button" class="promo-arrow next" aria-label="Tiếp">›</button>
+      </div>
+    </section>
 
-    <button class="ticker-arrow" id="tickerNext" aria-label="Thông báo tiếp">›</button>
-
-</section>
-
-
-<!-- SẢN PHẨM NỔI BẬT -->
-<section class="featured">
-
-    <div class="section-heading">
-        <span>♡</span>
+    <section class="section">
+      <div class="section-head">
         <h2>Sản phẩm nổi bật</h2>
-        <span>♡</span>
-    </div>
+      </div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
+  </main>
 
-    <p class="section-description">
-        Những món bánh thơm ngon được chuẩn bị mỗi ngày ♡
-    </p>
-
-    <div class="product-grid">
-
-        <a href="san-pham.html" class="product-card">
-            <div class="product-image">
-                <span class="best-seller">Best<br>Seller</span>
-                <img src="images/rau-cau-dua.jpg"
-                     alt="Rau câu dừa"
-                     onerror="this.style.display='none'">
-            </div>
-            <div class="product-info">
-                <h3>Rau câu dừa</h3>
-                <p>Thanh mát, béo thơm</p>
-                <strong>2.000đ / cục</strong>
-            </div>
-        </a>
-
-        <a href="san-pham.html" class="product-card">
-            <div class="product-image">
-                <img src="images/rau-cau-flan.jpg"
-                     alt="Rau câu flan"
-                     onerror="this.style.display='none'">
-            </div>
-            <div class="product-info">
-                <h3>Rau câu flan</h3>
-                <p>Mềm mịn, thơm ngon</p>
-                <strong>4.000đ / cục</strong>
-            </div>
-        </a>
-
-        <a href="san-pham.html" class="product-card">
-            <div class="product-image">
-                <img src="images/flan.jpg"
-                     alt="Bánh flan"
-                     onerror="this.style.display='none'">
-            </div>
-            <div class="product-info">
-                <h3>Bánh flan</h3>
-                <p>Béo mịn, hấp dẫn</p>
-                <strong>6.000đ / cái</strong>
-            </div>
-        </a>
-
-        <a href="san-pham.html" class="product-card">
-            <div class="product-image">
-                <img src="images/rau-cau-ca-phe.jpg"
-                     alt="Rau câu cà phê"
-                     onerror="this.style.display='none'">
-            </div>
-            <div class="product-info">
-                <h3>Rau câu cà phê</h3>
-                <p>Thơm vị cà phê</p>
-                <strong>10.000đ / cái</strong>
-            </div>
-        </a>
-
-    </div>
-
-    <a href="san-pham.html" class="view-all">
-        Xem tất cả sản phẩm →
-    </a>
-
-</section>
-
-
-<!-- GIỚI THIỆU -->
-<section class="about">
-
-    <div class="about-content">
-        <span class="about-label">♡ Về chúng mình ♡</span>
-
-        <h2>Một chút ngọt ngào<br>cho mỗi ngày thêm vui</h2>
-
-        <p>
-            Tiệm Bánh Ngọc Hân mang đến những món rau câu,
-            bánh flan thơm ngon, được chăm chút trong từng sản phẩm.
-            Tiệm nhận đặt bánh theo yêu cầu cho sinh nhật,
-            tiệc gia đình, lễ cúng và quà tặng.
-        </p>
-
-        <a href="lien-he.html" class="btn-primary">
-            Tìm hiểu thêm →
-        </a>
-    </div>
-
-    <div class="about-decoration">
-        🍮 🌸 ♡
-    </div>
-
-</section>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-
-    <div class="footer-content">
-
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
         <div>
-            <h2>Tiệm Bánh Ngọc Hân ♡</h2>
-            <p>Mát lạnh, thơm ngon, làm mới mỗi ngày.</p>
+          <h3 style="font-size:22px;color:#4f2a1d;">Tiệm Bánh Ngọc Hân</h3>
+          <p>Mát lạnh, thơm ngon, làm mới mỗi ngày.</p>
         </div>
-
         <div>
-            <h3>Liên hệ</h3>
-            <p>📍 301/31/6B Trần Xuân Soạn, Quận 7, TP.HCM</p>
-            <p>☎ 0772 789 769</p>
-            <p>💬 Zalo: 0772 789 769</p>
+          <h3 style="font-size:18px;color:#4f2a1d;">Liên kết</h3>
+          <p><a href="index.html">Trang chủ</a> · <a href="san-pham.html">Sản phẩm</a> · <a href="lien-he.html">Liên hệ</a></p>
         </div>
-
         <div>
-            <h3>Kết nối với tiệm</h3>
-            <a href="https://www.facebook.com/p/Ti%E1%BB%87m-B%C3%A1nh-Ng%E1%BB%8Dc-H%C3%A2n-61592739145845/"
-               target="_blank">Facebook</a>
-            <br>
-            <a href="https://zalo.me/0772789769"
-               target="_blank">Zalo đặt bánh</a>
+          <h3 style="font-size:18px;color:#4f2a1d;">Liên hệ</h3>
+          <p>Hotline / Zalo: <strong>0909 123 456</strong><br>08:00 – 20:30 mỗi ngày</p>
         </div>
-
+      </div>
+      <p class="footer-copy">© 2026 Tiệm Bánh Ngọc Hân</p>
     </div>
+  </footer>
 
-    <div class="copyright">
-        © 2026 Tiệm Bánh Ngọc Hân. All rights reserved. ♡
-    </div>
-
-</footer>
-
-
-<!-- NÚT LÊN ĐẦU TRANG -->
-<button id="backToTop" aria-label="Lên đầu trang">↑</button>
-
-
-<script src="script.js"></script>
-<script src="chat.js"></script>
-<script src="nghi-le.js"></script>
-
-<script>
-    // Thanh thông báo chuyển đổi nội dung
-    const tickerTrack = document.getElementById("tickerTrack");
-    const tickerItems = tickerTrack.children;
-    let tickerIndex = 0;
-
-    function showTicker(index) {
-        tickerIndex = (index + tickerItems.length) % tickerItems.length;
-        tickerTrack.style.transform =
-            `translateX(-${tickerIndex * 100}%)`;
-    }
-
-    document.getElementById("tickerNext").addEventListener("click", () => {
-        showTicker(tickerIndex + 1);
-    });
-
-    document.getElementById("tickerPrev").addEventListener("click", () => {
-        showTicker(tickerIndex - 1);
-    });
-
-    setInterval(() => {
-        showTicker(tickerIndex + 1);
-    }, 3500);
-
-    // Nút lên đầu trang
-    const topButton = document.getElementById("backToTop");
-
-    window.addEventListener("scroll", () => {
-        topButton.classList.toggle("show", window.scrollY > 300);
-    });
-
-    topButton.addEventListener("click", () => {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    });
-</script>
-
+  <script src="nghi-le.js"></script>
+  <script src="script.js"></script>
+  <script src="chat.js"></script>
 </body>
 </html>
